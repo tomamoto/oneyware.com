@@ -4,7 +4,8 @@ Static site for Oneyware, the independent game studio behind
 [Bowlbo: The Quest for Bing Bing](https://www.bowlbo.com).
 
 Plain HTML/CSS/JS — no build step. Deployed via Netlify (`netlify.toml`
-publishes the repo root).
+publishes the repo root). Live at <https://oneyware.netlify.app> —
+pushes to `main` deploy automatically.
 
 ## Local preview
 
